@@ -1,0 +1,35 @@
+# 기존 홈페이지 주소 → 새 페이지 (영구 이동 301)
+# main은 국문, main_e는 영문 주소입니다. 두 곳 모두 같은 새 페이지로 보냅니다.
+# 게시글 주소(notice_view, news_view)는 글 번호와 관계없이 소식 페이지로 보냅니다.
+index /
+ncass_aix ncass-aix.html
+ncass ncass-aix.html
+n_tems aps-ai.html
+n_ems aps-ai.html#enflo-vi
+n_work aps-ai.html
+smart_ncbrain ncbrain.html
+ncass_steel ncass-steel.html
+ncass_el ncass-steel.html#ncass-el
+ncbrain ncbrain.html
+nx siemens-nx.html
+powermill powermill.html
+smartFactory support.html
+smartWorkshop support.html
+supportProject support.html
+inquiry contact.html
+demo contact.html
+remoteSupport support.html#remote
+kakao support.html#ways
+notice news.html
+notice_view news.html
+news news.html
+news_view news.html
+build cases.html
+video cases.html#video
+download support.html#files
+intro about.html
+history about.html#history
+coPilosophy about.html#values
+culture about.html#values
+certification about.html#cert
+map about.html#location

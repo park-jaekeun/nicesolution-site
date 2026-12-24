@@ -19,9 +19,19 @@ for f, s in text.items():
     for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S): json.loads(j)
     for u in set(re.findall(r'(?:href|src)="([^"]+)"', s)):
         if re.match(r'(https?:|tel:|mailto:|data:)', u): continue
-        p, _, h = u.partition('#'); t = p or f
+        p, _, h = u.partition('#'); t = 'index.html' if p in ('./', '/') else (p or f)
+        if not os.path.exists(t) and os.path.exists(t + '.html'): t += '.html'
         if not os.path.exists(t): bad.append(f'{f}: 없는 파일 {u}')
         elif h and t in text and f'id="{h}"' not in text[t]: bad.append(f'{f}: 없는 위치 {u}')
+if os.path.exists('_redirects'):
+    seen = set()
+    for l in open('_redirects', encoding='utf-8').read().splitlines():
+        old, new, code = l.split(); p, _, h = new.partition('#'); t = (p.strip('/') or 'index') + '.html'
+        if old in seen: bad.append(f'_redirects: 겹치는 주소 {old}')
+        seen.add(old)
+        if t not in text: bad.append(f'_redirects: 없는 페이지 {new}')
+        elif h and f'id="{h}"' not in text[t]: bad.append(f'_redirects: 없는 위치 {new}')
+        if code != '301': bad.append(f'_redirects: 301이 아님 {l}')
 bad += [f'중복된 제목 또는 설명: {k}' for k, v in (titles + descs).items() if v > 1]
 print(f'{len(pages)}페이지 점검,', '문제 없음' if not bad else f'문제 {len(bad)}건')
 print(*bad, sep='\n')

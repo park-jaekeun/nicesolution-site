@@ -4,6 +4,8 @@ ROOT=os.path.dirname(os.path.abspath(__file__))
 SRC=ROOT+'/source'; OUT=os.environ.get('OUT',ROOT+'/dist')
 BASE=os.environ.get('BASE','').rstrip('/')       # e.g. https://nicesolution.net
 NOINDEX=os.environ.get('NOINDEX','1')=='1'
+CLEAN=os.environ.get('CLEAN','0')=='1'          # Cloudflare Pages용: 주소 끝의 .html을 뗀다
+def addr(o): return '' if o=='index.html' else (o[:-5] if CLEAN and o.endswith('.html') else o)
 FORM_URL=os.environ.get('FORM_URL','https://docs.google.com/forms/d/e/1FAIpQLSeW_5mtNpuhQ6xekUrhQXwDKXWGlU5j_UgQwoh9VDFnwLZ3lA/viewform')
 if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT+'/assets')
@@ -138,7 +140,7 @@ for k,(out,title,crumb,kind) in PAGES.items():
     desc=text(m.group(1)) if m else '나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다.'
     if k=='Main': desc='나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. NCASS AIX, NCASS Steel, APS AI를 개발하고 Autodesk 실버 파트너로 PowerMill·Fusion을 공급합니다.'
     if len(desc)>180: desc=desc[:desc.rfind('.',0,180)+1] or desc[:177]+'…'
-    url=(BASE+'/'+('' if out=='index.html' else out)) if BASE else ''
+    url=(BASE+'/'+addr(out)) if BASE else ''
     # json-ld
     graph=[ORG] if kind in('home','about','contact') else []
     if kind=='home': graph.append({"@type":"WebSite","name":"나이스솔루션","url":(BASE or 'https://nicesolution.net')+"/","inLanguage":"ko"})
@@ -194,15 +196,29 @@ shutil.copytree(SRC+'/files',OUT+'/files')
 # robots / sitemap / llms
 open(OUT+'/robots.txt','w').write('User-agent: *\nAllow: /\n'+(f'Sitemap: {BASE}/sitemap.xml\n' if BASE and not NOINDEX else ''))
 if BASE and not NOINDEX:
-    sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{BASE}/{"" if o=="index.html" else o}</loc><lastmod>{DATES[o]["date"]}</lastmod></url>\n' for o,_,_ in urls)+'</urlset>\n'
+    sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{BASE}/{addr(o)}</loc><lastmod>{DATES[o]["date"]}</lastmod></url>\n' for o,_,_ in urls)+'</urlset>\n'
     open(OUT+'/sitemap.xml','w').write(sm)
 b=BASE or ''
 ll='# 나이스솔루션 (NICE SOLUTION)\n\n> 나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 2000년에 설립했고, NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.\n\n'
 groups=[('자사 개발 제품',['ncass-aix.html','ncass-steel.html','aps-ai.html']),('공급·지원 제품',['powermill.html','fusion.html','ncbrain.html','siemens-nx.html']),('해결하는 문제',['solution-cam-time.html','solution-similar-parts.html','solution-cam-adoption.html','solution-equipment-bottleneck.html']),('기술',['tech-shape-analysis.html','tech-cam-automation.html','tech-machining-conditions.html','tech-equipment-monitoring.html']),('사례와 소식',['cases.html','news.html']),('회사와 문의',['about.html','faq.html','support.html','contact.html'])]
 d={o:(t,ds) for o,t,ds in urls}
 for g,os_ in groups:
-    ll+=f'## {g}\n\n'+''.join(f'- [{d[o][0].split(" | ")[0]}]({(b+'/') if b else ''}{o}): {d[o][1]}\n' for o in os_)+'\n'
+    ll+=f'## {g}\n\n'+''.join(f'- [{d[o][0].split(" | ")[0]}]({(b+'/') if b else ''}{addr(o)}): {d[o][1]}\n' for o in os_)+'\n'
 open(OUT+'/llms.txt','w',encoding='utf-8').write(ll)
 open(OUT+'/404.html','w',encoding='utf-8').write('<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>페이지를 찾을 수 없습니다 | 나이스솔루션</title></head><body style="font-family:sans-serif;padding:48px"><h1>페이지를 찾을 수 없습니다</h1><p><a href="index.html">나이스솔루션 홈으로 가기</a></p></body></html>')
+# Cloudflare Pages: 짧은 주소, 기존 주소 연결, 머리말
+if CLEAN:
+    for f in glob.glob(OUT+'/*.html'):
+        s=open(f,encoding='utf-8').read(); root='/' if f.endswith('/404.html') else './'
+        s=re.sub(r'href="([\w-]+)\.html(#[\w-]+)?"',lambda m:f'href="{root if m.group(1)=="index" else ("/" if root=="/" else "")+m.group(1)}{m.group(2) or ""}"',s)
+        open(f,'w',encoding='utf-8').write(s)
+    rd=['/main / 301','/main/ / 301','/main_e / 301','/main_e/ / 301']
+    for l in open(SRC+'/redirects.txt',encoding='utf-8'):
+        l=l.split()
+        if not l or l[0].startswith('#'): continue
+        p,_,h=l[1].partition('#'); to='/'+addr(p.lstrip('/'))+('#'+h if h else '')
+        rd+=[f'/{d}/{l[0]}.html {to} 301' for d in('main','main_e')]
+    open(OUT+'/_redirects','w',encoding='utf-8').write('\n'.join(rd)+'\n')
+    open(OUT+'/_headers','w',encoding='utf-8').write('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n\nhttps://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n')
 json.dump(DATES,open(SRC+'/dates.json','w'),ensure_ascii=False,indent=1,sort_keys=True)
 print(len(urls),'pages;',len(os.listdir(OUT+'/assets')),'assets')
