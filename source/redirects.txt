@@ -13,9 +13,9 @@ ncass_el ncass-steel.html#ncass-el
 ncbrain ncbrain.html
 nx siemens-nx.html
 powermill powermill.html
-smartFactory support.html
-smartWorkshop support.html
-supportProject support.html
+smartFactory faq.html#g5
+smartWorkshop faq.html#g5
+supportProject faq.html#g5
 inquiry contact.html
 demo contact.html
 remoteSupport support.html#remote
