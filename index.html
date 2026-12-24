@@ -25,6 +25,7 @@ img{max-width:100%;height:auto}
 html{scroll-padding-top:76px}
 header{position:sticky;top:0;z-index:50}
 }
+header nav a.on{color:#0058A8 !important;text-decoration:underline !important;text-decoration-thickness:2px !important;text-underline-offset:8px}
 @media print{header{position:static !important}}
 @media (max-width:720px){
 h1{font-size:32px !important;line-height:1.3 !important}
@@ -424,5 +425,16 @@ section>div,header>div,footer>div{padding-left:20px !important;padding-right:20p
 </footer>
 
 </div>
+<script>
+(function(){
+var ids=['solutions','products','tech'],links={},secs={},tick=false;
+ids.forEach(function(i){links[i]=document.querySelector('header nav a[href$="#'+i+'"]');secs[i]=document.getElementById(i);});
+function run(){tick=false;var line=Math.min(window.innerHeight*0.35,260),cur='';
+ids.forEach(function(i){var r=secs[i].getBoundingClientRect();if(r.top<=line&&r.bottom>line)cur=i;});
+ids.forEach(function(i){links[i].classList.toggle('on',i===cur);if(i===cur)links[i].setAttribute('aria-current','true');else links[i].removeAttribute('aria-current');});}
+function ask(){if(!tick){tick=true;requestAnimationFrame(run);}}
+window.addEventListener('scroll',ask,{passive:true});window.addEventListener('resize',ask);window.addEventListener('load',ask);run();
+})();
+</script>
 </body>
 </html>
