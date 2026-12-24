@@ -11,7 +11,7 @@ git push origin main
 W="$(mktemp -d)"
 trap 'git worktree remove --force "$W" 2>/dev/null || true' EXIT
 git fetch -q origin gh-pages
-git worktree add -q -B gh-pages "$W" origin/gh-pages
+git worktree add -q -B gh-pages "$W" FETCH_HEAD
 find "$W" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 cp -r dist/. "$W"/
 touch "$W/.nojekyll"
