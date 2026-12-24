@@ -1,6 +1,6 @@
 # 나이스솔루션 (NICE SOLUTION)
 
-> 나이스솔루션은 가공 현장의 경험을 데이터와 AI로 바꾸는 CAM 자동화·제조 AI 전문기업입니다. 2000년에 설립했고, 금형과 정밀 부품 가공 기업을 위한 NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.
+> 나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 2000년에 설립했고, NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.
 
 ## 자사 개발 제품
 
