@@ -219,6 +219,6 @@ if CLEAN:
         p,_,h=l[1].partition('#'); to='/'+addr(p.lstrip('/'))+('#'+h if h else '')
         rd+=[f'/{d}/{l[0]}.html {to} 301' for d in('main','main_e')]
     open(OUT+'/_redirects','w',encoding='utf-8').write('\n'.join(rd)+'\n')
-    open(OUT+'/_headers','w',encoding='utf-8').write('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n\nhttps://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n')
+    open(OUT+'/_headers','w',encoding='utf-8').write('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n\nhttps://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n\nhttps://:project.:account.workers.dev/*\n  X-Robots-Tag: noindex\n')
 json.dump(DATES,open(SRC+'/dates.json','w'),ensure_ascii=False,indent=1,sort_keys=True)
 print(len(urls),'pages;',len(os.listdir(OUT+'/assets')),'assets')

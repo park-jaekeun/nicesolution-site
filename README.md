@@ -32,9 +32,10 @@
 
 `BASE=https://nicesolution.net NOINDEX=0 python3 build.py`로 만들면 대표 주소(canonical), 사이트맵, 검색 허용, 탐색 경로 정보가 들어갑니다. 문의 양식 주소는 `FORM_URL`로 바꿀 수 있습니다.
 
-## Cloudflare Pages
+## Cloudflare
 
-- 연결할 저장소의 브랜치: `main`, 만들기 명령: `bash cloudflare.sh`, 결과 폴더: `dist`
-- Cloudflare Pages는 주소 끝의 `.html`을 떼고 보여 주므로, 이 명령은 링크와 대표 주소도 `.html` 없이 만듭니다.
+- 연결할 저장소의 브랜치: `main`, 만들기 명령(Build command): `bash cloudflare.sh`, 게시 명령(Deploy command): `npx wrangler deploy`
+- 게시할 폴더(`dist`)와 이름은 `wrangler.jsonc`에 있습니다.
+- Cloudflare는 주소 끝의 `.html`을 떼고 보여 주므로, 이 명령은 링크와 대표 주소도 `.html` 없이 만듭니다.
 - 환경 변수를 넣지 않으면 검색에 나오지 않는 시험용으로 만들어집니다. 정식 도메인을 연결할 때만 `BASE=https://nicesolution.net`, `NOINDEX=0`을 넣습니다.
 - `main`에 올리면 자동으로 다시 게시됩니다.
