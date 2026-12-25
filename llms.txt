@@ -1,16 +1,16 @@
 # 나이스솔루션 (NICE SOLUTION)
 
-> 나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 2000년에 설립했고, NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.
+> 나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 금형 분야에서 26년간 쌓은 가공 기술을 방산·로봇 등 정밀 부품 가공으로 넓히고 있습니다. 2000년에 설립했고, NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.
 
 ## 자사 개발 제품
 
-- [NCASS AIX](ncass-aix.html): NCASS AIX는 나이스솔루션이 개발한 AI 기반 CAM 지능화 솔루션입니다. 3D 모델의 형상을 AI로 분석해 과거에 가공한 비슷한 모델을 찾고, 공정·공구·가공조건을 추천하며, Autodesk PowerMill과 연계해 가공 경로를 만듭니다.
-- [NCASS Steel](ncass-steel.html): NCASS Steel은 나이스솔루션이 개발한 CAM 자동화·가공 데이터 표준화 솔루션입니다. 3D 모델의 형상을 분석해 회사가 쌓아 둔 가공 기준대로 공구·가공 순서·가공조건을 자동으로 설계하고, Autodesk PowerMill과 연계해 가공 경로를 만듭니다.
+- [엔카스 AIX (NCASS AIX)](ncass-aix.html): NCASS AIX는 나이스솔루션이 개발한 AI 기반 CAM 지능화 솔루션입니다. 3D 모델의 형상을 AI로 분석해 과거에 가공한 비슷한 모델을 찾고, 공정·공구·가공조건을 추천하며, Autodesk PowerMill과 연계해 가공 경로를 만듭니다.
+- [엔카스 스틸 (NCASS Steel)](ncass-steel.html): NCASS Steel은 나이스솔루션이 개발한 CAM 자동화·가공 데이터 표준화 솔루션입니다. 3D 모델의 형상을 분석해 회사가 쌓아 둔 가공 기준대로 공구·가공 순서·가공조건을 자동으로 설계하고, Autodesk PowerMill과 연계해 가공 경로를 만듭니다.
 - [APS AI (ENFLO Vi·ENFLO C)](aps-ai.html): APS AI는 나이스솔루션의 설비 모니터링 제품 ENFLO Vi와 AI 스케줄러 ENFLO C로 이루어진 생산계획 솔루션입니다. 설비 데이터를 실시간으로 모으고, 가공시간을 예측해 작업을 설비에 배정하며, 현장 상황이 바뀌면 일정을 다시 계획합니다.
 
 ## 공급·지원 제품
 
-- [Autodesk Fusion with PowerMill 도입·갱신·교육](powermill.html): Autodesk Fusion with PowerMill은 오토데스크가 개발한 고속 가공·5축 CNC 가공용 CAM 소프트웨어입니다. 나이스솔루션(주)은 오토데스크코리아 실버 파트너로서 PowerMill의 신규 도입, 라이선스 갱신, 사용자 교육, 기술지원을 제공합니다.
+- [Autodesk PowerMill(파워밀) 국내 도입·갱신·교육·기술지원](powermill.html): Autodesk Fusion with PowerMill은 오토데스크가 개발한 고속 가공·5축 CNC 가공용 CAM 소프트웨어입니다. 나이스솔루션(주)은 오토데스크코리아 실버 파트너로서 PowerMill의 신규 도입, 라이선스 갱신, 사용자 교육, 기술지원을 제공합니다.
 - [Autodesk Fusion 도입·갱신·교육](fusion.html): Autodesk Fusion은 3D 설계부터 가공, 시뮬레이션, PCB 설계까지 하나의 플랫폼에서 다루는 오토데스크의 클라우드 기반 통합 CAD/CAM 소프트웨어입니다. 나이스솔루션(주)은 오토데스크코리아 실버 파트너로서 Fusion의 신규 도입, 갱신, 교육, 기술지원을 제공합니다.
 - [NCBrain](ncbrain.html): NCBrain은 (주)엔씨비가 개발한 NC 가공조건 최적화 소프트웨어입니다. CAM에서 만든 NC 데이터를 가공 데이터베이스로 시뮬레이션해, 절삭 부하에 맞게 이송속도를 조절하고 가공 경로를 고친 최적화된 NC 데이터로 바꿉니다. 나이스솔루션(주)은 NCBrain을 공급하고 기술지원합니다.
 - [Siemens NX](siemens-nx.html): Siemens NX는 지멘스가 개발한 통합 CAD/CAM/CAE 소프트웨어입니다. 제품 설계, 해석, 가공을 하나의 환경에서 다루며, 제품 수명주기 관리(PLM) 플랫폼인 Teamcenter와 연결됩니다. 나이스솔루션(주)은 Siemens NX를 공급하고 교육과 기술지원을 제공합니다.
@@ -22,10 +22,15 @@
 - [CAM 소프트웨어를 도입·교체할 때](solution-cam-adoption.html): CAM 소프트웨어를 도입하거나 교체할 때는 가공 품목에 맞는 제품 선택과 도입 후 교육·기술지원이 중요합니다. 나이스솔루션은 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion의 도입과 갱신부터 설치, 교육, 기술지원까지 제공합니다.
 - [어느 설비에서 일이 막히는지 모를 때](solution-equipment-bottleneck.html): 어느 설비에서 일이 막히는지 모르는 문제는 설비 가동 데이터를 모아 숫자로 보면 풀 수 있습니다. 나이스솔루션의 APS AI는 ENFLO Vi로 설비 가동·비가동 데이터를 모아 가동률과 비가동 원인을 보여 주고, ENFLO C로 작업 일정을 계획합니다.
 
+## 적용 산업
+
+- [정밀 부품 CNC 가공 자동화](industry-precision-parts.html): 정밀 부품 CNC 가공 자동화는 공정설계, 공구 선택, 가공조건 입력처럼 부품마다 반복되는 CAM 준비 작업을 데이터와 AI로 줄이는 방법입니다. 나이스솔루션은 금형 분야에서 26년간 쌓은 CAM 자동화와 형상분석 기술을 방산·로봇 등 정밀 부품 가공으로 넓히고 있습니다.
+- [금형 가공 CAM 자동화](industry-mold.html): 금형 가공 CAM 자동화는 코어, 원판, 전극을 가공할 때 반복되는 공정설계, 공구 선택, 가공조건 입력을 회사 기준대로 자동으로 처리하는 방법입니다. 나이스솔루션은 NCASS Steel, NCASS el, NCASS AIX를 직접 개발해 공급하며, NCASS 도입 기업은 159개사입니다(2026년 12월 기준).
+
 ## 기술
 
-- [형상분석 기술 (AI 3D 형상 인지)](tech-shape-analysis.html): 형상분석은 3D 모델의 형상을 AI로 분석해 과거에 가공한 비슷한 모델과 그 가공 방법을 찾는 기술입니다. 나이스솔루션은 이 기술을 AI 기반 CAM 지능화 솔루션 NCASS AIX에 적용했습니다.
-- [가공 자동화 기술 (CAM 자동화)](tech-cam-automation.html): 가공 자동화는 3D 모델의 형상을 분석해 공구, 가공 순서, 가공조건을 회사가 정한 기준대로 자동으로 설계하는 기술입니다. 나이스솔루션은 이 기술을 CAM 자동화 솔루션 NCASS Steel과 전극 가공용 NCASS el에 적용했습니다.
+- [AI 3D CAD 형상분석·유사모델 검색·CAM 공정 추천 기술](tech-shape-analysis.html): AI 3D CAD 형상분석은 3D 모델의 형상을 AI로 분석해 과거에 가공한 비슷한 모델과 그 가공 방법을 찾는 기술입니다. 나이스솔루션은 이 기술을 AI 기반 CAM 지능화 솔루션 NCASS AIX에 적용했습니다.
+- [CAM 자동화·CNC 가공공정 자동설계 기술](tech-cam-automation.html): CAM 자동화는 3D 모델의 형상을 분석해 공구, 가공 순서, 가공조건을 회사가 정한 기준대로 자동으로 설계하는 기술입니다. 이 가운데 무엇을 어떤 순서로 깎을지 정하는 단계가 CNC 가공공정 자동설계입니다. 나이스솔루션은 이 기술을 NCASS Steel과 전극 가공용 NCASS el에 적용했습니다.
 - [가공조건 최적화 기술 (가공 데이터 표준화)](tech-machining-conditions.html): 가공조건 최적화는 회사의 장비, 공구, 소재, 가공 방법을 데이터베이스로 표준화하고, 공구와 가공 전략에 맞는 가공조건을 자동으로 적용하는 기술입니다. 나이스솔루션은 이 기술을 NCASS Steel과 NCASS AIX에 적용했습니다.
 - [설비 모니터링 기술](tech-equipment-monitoring.html): 설비 모니터링은 생산설비의 가동 상태와 가공 정보를 실시간으로 모아 가동률과 비가동 원인을 숫자로 보여 주는 기술입니다. 나이스솔루션은 이 기술을 APS AI의 ENFLO Vi에 적용했고, 모은 데이터는 AI 스케줄러 ENFLO C의 생산계획에 쓰입니다.
 
@@ -47,7 +52,7 @@
 
 ## 회사와 문의
 
-- [회사소개](about.html): 나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 2000년에 설립해 CAM 자동화 솔루션 NCASS를 직접 개발했고, 오토데스크코리아 실버 파트너로서 PowerMill과 Fusion을 공급합니다.
+- [회사소개](about.html): 나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 2000년에 설립해 CAM 자동화 솔루션 NCASS를 직접 개발했고, 오토데스크코리아 실버 파트너로서 PowerMill과 Fusion을 공급합니다.
 - [자주 묻는 질문 (FAQ)](faq.html): 나이스솔루션의 회사, 제품, 도입과 지원에 대해 자주 받는 질문과 답입니다. 제품별 질문은 각 제품 페이지에도 있습니다.
 - [고객지원](support.html): 나이스솔루션 고객지원은 NCASS, NCBrain, APS AI, Autodesk PowerMill·Fusion, Siemens NX 사용 고객에게 원격지원과 방문 지원, 자료를 제공합니다. 대표 전화는 02-2027-0077이고, 영업일 09~18시에 운영합니다.
 - [문의하기](contact.html): 나이스솔루션은 전화와 홈페이지 문의 양식으로 도입 상담, 데모, 견적, 라이선스 갱신, 기술지원, 정부지원사업 활용 문의를 받습니다. 대표 전화는 02-2027-0077입니다.
