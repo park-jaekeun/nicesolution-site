@@ -39,3 +39,7 @@
 - Cloudflare는 주소 끝의 `.html`을 떼고 보여 주므로, 이 명령은 링크와 대표 주소도 `.html` 없이 만듭니다.
 - 정식 주소(https://nicesolution.net)와 검색 허용 상태로 만듭니다. `workers.dev` 주소는 `_headers`에서 검색을 막습니다.
 - `main`에 올리면 자동으로 다시 게시됩니다.
+
+## 소식 더하기
+
+`source/news.json` 맨 위에 항목을 넣고 `python3 build.py`를 실행한다. 소식 목록, 상세 페이지, 첫 화면의 최근 소식 3건이 함께 바뀐다. `News.dc.html`의 목록과 `News-*.dc.html`은 `news.py`가 만들므로 직접 고치지 않는다. 형식은 `news.py` 맨 위 설명을 본다.

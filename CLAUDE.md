@@ -1,6 +1,7 @@
 # 작업 규칙
 
 - 원본은 `source/`만 고친다. `dist/`와 `gh-pages`는 직접 고치지 않는다.
+- 소식은 `source/news.json`에만 더하거나 고친다. 목록(`News.dc.html`), 상세 페이지(`News-*.dc.html`), 첫 화면의 최근 소식은 `build.py`가 다시 만들므로 직접 고치면 사라진다.
 - 메뉴, 페이지 제목, 구조화 데이터는 `build.py`에서 관리한다. 페이지를 더하면 `PAGES`와 llms.txt 목록에도 넣는다.
 - 고친 뒤 `python3 build.py`와 `python3 check.py`를 실행하고, PC와 휴대폰 너비에서 화면을 확인한다.
 - 게시(`deploy.sh`), 도메인·DNS·호스팅 변경, 삭제는 사람의 승인을 받은 뒤 한다.
