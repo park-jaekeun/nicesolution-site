@@ -193,6 +193,8 @@ for k,(out,title,crumb,kind) in PAGES.items():
     open(f'{OUT}/{out}','w',encoding='utf-8').write(head+body+(SPY if k=='Main' else '')+'\n</body>\n</html>\n')
     urls.append((out,title,desc))
 shutil.copytree(SRC+'/files',OUT+'/files')
+# 검색엔진 소유 확인 파일(구글, IndexNow). 이 이름 그대로 사이트 맨 위에 둔다. 지우면 확인이 풀린다.
+shutil.copytree(SRC+'/root',OUT,dirs_exist_ok=True)
 # robots / sitemap / llms
 open(OUT+'/robots.txt','w').write('User-agent: *\nAllow: /\n'+(f'Sitemap: {BASE}/sitemap.xml\n' if BASE and not NOINDEX else ''))
 if BASE and not NOINDEX:

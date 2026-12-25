@@ -2,7 +2,7 @@
 import collections, glob, json, os, re, sys
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dist'); os.chdir(D)
 bad = []; titles = collections.Counter(); descs = collections.Counter()
-pages = [f for f in sorted(glob.glob('*.html')) if f != '404.html']
+pages = [f for f in sorted(glob.glob('*.html')) if f != '404.html' and not re.fullmatch(r'google[0-9a-f]{16}\.html', f)]
 text = {f: open(f, encoding='utf-8').read() for f in pages}
 for f, s in text.items():
     titles[re.search('<title>(.*?)</title>', s).group(1)] += 1
