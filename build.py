@@ -22,6 +22,7 @@ PAGES={ # src: (out, seo title, crumb list, kind)
 'TechShape':('tech-shape-analysis.html','AI 3D CAD 형상분석·유사모델 검색·CAM 공정 추천 기술 | 나이스솔루션',['기술','형상분석'],'article'),
 'TechAuto':('tech-cam-automation.html','CAM 자동화·CNC 가공공정 자동설계 기술 | 나이스솔루션',['기술','CAM 자동화'],'article'),
 'TechCond':('tech-machining-conditions.html','가공조건 최적화 기술 (가공 데이터 표준화) | 나이스솔루션',['기술','가공조건 최적화'],'article'),
+'TechKnowhow':('machining-knowhow-data.html','숙련자의 가공 노하우를 데이터로 만드는 방법 | 가공 DB와 AI 활용 | 나이스솔루션',['기술','가공 노하우 데이터화'],'article'),
 'TechMonitor':('tech-equipment-monitoring.html','설비 모니터링 기술 | 나이스솔루션',['기술','설비 모니터링'],'article'),
 'SolCamTime':('solution-cam-time.html','CAM 작업시간이 오래 걸릴 때 | CAM 자동화로 줄이는 방법 | 나이스솔루션',['솔루션','CAM 작업시간이 오래 걸릴 때'],'article'),
 'SolSimilar':('solution-similar-parts.html','비슷한 제품을 매번 처음부터 작업할 때 | AI 유사모델 검색 | 나이스솔루션',['솔루션','비슷한 제품을 매번 처음부터 작업할 때'],'article'),
@@ -210,7 +211,7 @@ if BASE and not NOINDEX:
     open(OUT+'/sitemap.xml','w').write(sm)
 b=BASE or ''
 ll='# 나이스솔루션 (NICE SOLUTION)\n\n> 나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 금형 분야에서 26년간 쌓은 가공 기술을 방산·로봇 등 정밀 부품 가공으로 넓히고 있습니다. 2000년에 설립했고, NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.\n\n'
-groups=[('자사 개발 제품',['ncass-aix.html','ncass-steel.html','aps-ai.html']),('공급·지원 제품',['powermill.html','fusion.html','ncbrain.html','siemens-nx.html']),('해결하는 문제',['solution-cam-time.html','solution-similar-parts.html','solution-cam-adoption.html','solution-equipment-bottleneck.html']),('적용 산업',['industry-precision-parts.html','industry-mold.html']),('기술',['tech-shape-analysis.html','tech-cam-automation.html','tech-machining-conditions.html','tech-equipment-monitoring.html']),('사례와 소식',['cases.html','news.html']+[PAGES[k][0] for k in NEWS]),('회사와 문의',['about.html','faq.html','support.html','contact.html'])]
+groups=[('자사 개발 제품',['ncass-aix.html','ncass-steel.html','aps-ai.html']),('공급·지원 제품',['powermill.html','fusion.html','ncbrain.html','siemens-nx.html']),('해결하는 문제',['solution-cam-time.html','solution-similar-parts.html','solution-cam-adoption.html','solution-equipment-bottleneck.html']),('적용 산업',['industry-precision-parts.html','industry-mold.html']),('기술',['tech-shape-analysis.html','tech-cam-automation.html','tech-machining-conditions.html','machining-knowhow-data.html','tech-equipment-monitoring.html']),('사례와 소식',['cases.html','news.html']+[PAGES[k][0] for k in NEWS]),('회사와 문의',['about.html','faq.html','support.html','contact.html'])]
 d={o:(t,ds) for o,t,ds in urls}
 for g,os_ in groups:
     ll+=f'## {g}\n\n'+''.join(f'- [{d[o][0].split(" | ")[0]}]({(b+'/') if b else ''}{addr(o)}): {d[o][1]}\n' for o in os_)+'\n'

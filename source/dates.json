@@ -25,7 +25,7 @@
  },
  "index.html": {
   "date": "2026-12-25",
-  "hash": "b20b9b7a45b40c2a"
+  "hash": "64f5f04a7cfeb050"
  },
  "industry-mold.html": {
   "date": "2026-12-25",
@@ -33,11 +33,15 @@
  },
  "industry-precision-parts.html": {
   "date": "2026-12-25",
-  "hash": "af7867d50a8d579a"
+  "hash": "70bd069938fe8690"
+ },
+ "machining-knowhow-data.html": {
+  "date": "2026-12-25",
+  "hash": "18e5e64aea8cab06"
  },
  "ncass-aix.html": {
   "date": "2026-12-25",
-  "hash": "3ef0ccd44d17c108"
+  "hash": "17b1ab19ece14001"
  },
  "ncass-steel.html": {
   "date": "2026-12-25",
@@ -113,15 +117,15 @@
  },
  "solution-cam-time.html": {
   "date": "2026-12-25",
-  "hash": "ccad78e69fe9b8c0"
+  "hash": "9cda21bae7f7c3a4"
  },
  "solution-equipment-bottleneck.html": {
   "date": "2026-12-24",
   "hash": "c4f6d07c4fb562ba"
  },
  "solution-similar-parts.html": {
-  "date": "2026-12-24",
-  "hash": "15209348bb181d0e"
+  "date": "2026-12-25",
+  "hash": "46612bcfd42961a5"
  },
  "support.html": {
   "date": "2026-12-24",
@@ -137,7 +141,7 @@
  },
  "tech-machining-conditions.html": {
   "date": "2026-12-25",
-  "hash": "623887800fca4423"
+  "hash": "dbedb03d33ab27be"
  },
  "tech-shape-analysis.html": {
   "date": "2026-12-25",
