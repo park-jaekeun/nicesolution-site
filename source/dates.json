@@ -1,7 +1,7 @@
 {
  "about.html": {
   "date": "2026-12-25",
-  "hash": "bf9a5abc32b2993f"
+  "hash": "ad7481cac87740ab"
  },
  "aps-ai.html": {
   "date": "2026-12-24",
@@ -16,8 +16,8 @@
   "hash": "38cbcf1b7e0a01b9"
  },
  "faq.html": {
-  "date": "2026-12-24",
-  "hash": "54ef2d706ec59dc3"
+  "date": "2026-12-25",
+  "hash": "e3dbb367f6df80b6"
  },
  "fusion.html": {
   "date": "2026-12-24",
@@ -25,15 +25,23 @@
  },
  "index.html": {
   "date": "2026-12-25",
-  "hash": "0444dd65663bffb6"
+  "hash": "b20b9b7a45b40c2a"
+ },
+ "industry-mold.html": {
+  "date": "2026-12-25",
+  "hash": "3965004ebdd91776"
+ },
+ "industry-precision-parts.html": {
+  "date": "2026-12-25",
+  "hash": "af7867d50a8d579a"
  },
  "ncass-aix.html": {
-  "date": "2026-12-24",
-  "hash": "493ab8b8094bc78a"
+  "date": "2026-12-25",
+  "hash": "3ef0ccd44d17c108"
  },
  "ncass-steel.html": {
-  "date": "2026-12-24",
-  "hash": "278a3cc8f04fc890"
+  "date": "2026-12-25",
+  "hash": "657c5be8e8b15939"
  },
  "ncbrain.html": {
   "date": "2026-12-24",
@@ -88,8 +96,8 @@
   "hash": "8ee4e4d641c62e4e"
  },
  "powermill.html": {
-  "date": "2026-12-24",
-  "hash": "66ccedab62486736"
+  "date": "2026-12-25",
+  "hash": "57b51fd87200a9e9"
  },
  "privacy.html": {
   "date": "2026-12-25",
@@ -104,8 +112,8 @@
   "hash": "8ea807d48bfd8453"
  },
  "solution-cam-time.html": {
-  "date": "2026-12-24",
-  "hash": "9f3d5e0ea3355f49"
+  "date": "2026-12-25",
+  "hash": "ccad78e69fe9b8c0"
  },
  "solution-equipment-bottleneck.html": {
   "date": "2026-12-24",
@@ -120,19 +128,19 @@
   "hash": "d891b39431dcb84d"
  },
  "tech-cam-automation.html": {
-  "date": "2026-12-24",
-  "hash": "681961fddf541687"
+  "date": "2026-12-25",
+  "hash": "6cc6798403066ee8"
  },
  "tech-equipment-monitoring.html": {
-  "date": "2026-12-24",
-  "hash": "f51878b281176f07"
+  "date": "2026-12-25",
+  "hash": "4a737bfa33b08bb4"
  },
  "tech-machining-conditions.html": {
-  "date": "2026-12-24",
-  "hash": "d42649a6b3461de3"
+  "date": "2026-12-25",
+  "hash": "623887800fca4423"
  },
  "tech-shape-analysis.html": {
-  "date": "2026-12-24",
-  "hash": "521a7e0adafe6eaf"
+  "date": "2026-12-25",
+  "hash": "57d5e48292fcd1e4"
  }
 }

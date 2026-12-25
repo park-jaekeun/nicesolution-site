@@ -10,23 +10,25 @@ FORM_URL=os.environ.get('FORM_URL','https://docs.google.com/forms/d/e/1FAIpQLSeW
 if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT+'/assets')
 PAGES={ # src: (out, seo title, crumb list, kind)
-'Main':('index.html','나이스솔루션 | CAM 자동화·제조 AI 전문기업 (NCASS, PowerMill, Fusion)',[],'home'),
-'NcassAix':('ncass-aix.html','NCASS AIX | AI 기반 CAM 지능화 솔루션 | 나이스솔루션',['제품','NCASS AIX'],'product'),
-'NcassSteel':('ncass-steel.html','NCASS Steel | CAM 자동화·가공 데이터 표준화 솔루션 | 나이스솔루션',['제품','NCASS Steel'],'product'),
+'Main':('index.html','나이스솔루션 | CNC 가공 CAM 자동화·제조 AI 전문기업 (NCASS, PowerMill, Fusion)',[],'home'),
+'NcassAix':('ncass-aix.html','엔카스 AIX (NCASS AIX) | AI 형상분석·CAM 공정설계 지능화 솔루션 | 나이스솔루션',['제품','NCASS AIX'],'product'),
+'NcassSteel':('ncass-steel.html','엔카스 스틸 (NCASS Steel) | CAM 공정설계 자동화·가공 데이터 표준화 | 나이스솔루션',['제품','NCASS Steel'],'product'),
 'ApsAi':('aps-ai.html','APS AI (ENFLO Vi·ENFLO C) | 설비 모니터링·AI 생산 스케줄링 | 나이스솔루션',['제품','APS AI'],'product'),
-'PowerMill':('powermill.html','Autodesk Fusion with PowerMill 도입·갱신·교육 | 오토데스크 실버 파트너 나이스솔루션',['제품','Fusion with PowerMill'],'resale'),
+'PowerMill':('powermill.html','Autodesk PowerMill(파워밀) 국내 도입·갱신·교육·기술지원 | 오토데스크 실버 파트너 나이스솔루션',['제품','Fusion with PowerMill'],'resale'),
 'Fusion':('fusion.html','Autodesk Fusion 도입·갱신·교육 | 오토데스크 실버 파트너 나이스솔루션',['제품','Autodesk Fusion'],'resale'),
 'Ncbrain':('ncbrain.html','NCBrain | NC 가공조건 최적화 소프트웨어 공급·기술지원 | 나이스솔루션',['제품','NCBrain'],'resale'),
 'Nx':('siemens-nx.html','Siemens NX | 통합 CAD/CAM/CAE 공급·기술지원 | 나이스솔루션',['제품','Siemens NX'],'resale'),
 'About':('about.html','회사소개 | 나이스솔루션 (NICE SOLUTION)',['회사소개'],'about'),
-'TechShape':('tech-shape-analysis.html','형상분석 기술 (AI 3D 형상 인지) | 나이스솔루션',['기술','형상분석'],'article'),
-'TechAuto':('tech-cam-automation.html','가공 자동화 기술 (CAM 자동화) | 나이스솔루션',['기술','가공 자동화'],'article'),
+'TechShape':('tech-shape-analysis.html','AI 3D CAD 형상분석·유사모델 검색·CAM 공정 추천 기술 | 나이스솔루션',['기술','형상분석'],'article'),
+'TechAuto':('tech-cam-automation.html','CAM 자동화·CNC 가공공정 자동설계 기술 | 나이스솔루션',['기술','CAM 자동화'],'article'),
 'TechCond':('tech-machining-conditions.html','가공조건 최적화 기술 (가공 데이터 표준화) | 나이스솔루션',['기술','가공조건 최적화'],'article'),
 'TechMonitor':('tech-equipment-monitoring.html','설비 모니터링 기술 | 나이스솔루션',['기술','설비 모니터링'],'article'),
 'SolCamTime':('solution-cam-time.html','CAM 작업시간이 오래 걸릴 때 | CAM 자동화로 줄이는 방법 | 나이스솔루션',['솔루션','CAM 작업시간이 오래 걸릴 때'],'article'),
 'SolSimilar':('solution-similar-parts.html','비슷한 제품을 매번 처음부터 작업할 때 | AI 유사모델 검색 | 나이스솔루션',['솔루션','비슷한 제품을 매번 처음부터 작업할 때'],'article'),
 'SolCamAdopt':('solution-cam-adoption.html','CAM 소프트웨어를 도입·교체할 때 | PowerMill·Fusion 도입과 갱신 | 나이스솔루션',['솔루션','CAM 소프트웨어를 도입·교체할 때'],'article'),
 'SolBottleneck':('solution-equipment-bottleneck.html','어느 설비에서 일이 막히는지 모를 때 | 설비 모니터링과 생산 스케줄링 | 나이스솔루션',['솔루션','어느 설비에서 일이 막히는지 모를 때'],'article'),
+'IndParts':('industry-precision-parts.html','정밀 부품 CNC 가공 자동화 | 방산·로봇 부품 CAM 자동화·AI 형상분석 | 나이스솔루션',['적용 산업','정밀 부품 가공'],'article'),
+'IndMold':('industry-mold.html','금형 가공 CAM 자동화 | 코어·전극 가공 자동화와 도입 사례 | 나이스솔루션',['적용 산업','금형 가공'],'article'),
 'Faq':('faq.html','자주 묻는 질문 (FAQ) | 나이스솔루션',['FAQ'],'faq'),
 'Contact':('contact.html','문의하기 | 나이스솔루션 02-2027-0077',['문의'],'contact'),
 'Cases':('cases.html','도입 사례 | LG전자·삼우코리아·대창금형 CAM 자동화 구축 사례 | 나이스솔루션',['사례'],'article'),
@@ -44,7 +46,7 @@ def asset(i):
     d=OUT+'/assets/'+name
     if not os.path.exists(d): shutil.copy(p,d)
     return 'assets/'+name
-ORG={"@type":"Organization","@id":(BASE or '')+"/#organization","name":"나이스솔루션(주)","alternateName":["나이스솔루션","NICE SOLUTION","Nice Solution Co., Ltd.","나이스솔루션뱅크"],"url":(BASE or 'https://nicesolution.net')+"/","telephone":"+82-2-2027-0077","faxNumber":"+82-2-2027-1119","foundingDate":"2000-06-02","description":"나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다.","address":{"@type":"PostalAddress","streetAddress":"디지털로9길 99 스타밸리 1114호","addressLocality":"금천구","addressRegion":"서울특별시","addressCountry":"KR"}}
+ORG={"@type":"Organization","@id":(BASE or '')+"/#organization","name":"나이스솔루션(주)","alternateName":["나이스솔루션","NICE SOLUTION","Nice Solution Co., Ltd.","나이스솔루션뱅크"],"url":(BASE or 'https://nicesolution.net')+"/","telephone":"+82-2-2027-0077","faxNumber":"+82-2-2027-1119","foundingDate":"2000-06-02","description":"나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다.","address":{"@type":"PostalAddress","streetAddress":"디지털로9길 99 스타밸리 1114호","addressLocality":"금천구","addressRegion":"서울특별시","addressCountry":"KR"}}
 def text(s): return html.unescape(re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',s))).strip()
 EXTRA_CSS='''
 html{scroll-behavior:smooth}
@@ -140,8 +142,8 @@ for k,(out,title,crumb,kind) in PAGES.items():
     body=re.sub(r'src="(assets/[^"]+)"',size,body)
     # description
     m=re.search(r'<p style="font-size: 19px[^>]*>(.*?)</p>',body,re.S) or re.search(r'<p style="font-size: 20px[^>]*>(.*?)</p>',body,re.S)
-    desc=text(m.group(1)) if m else '나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다.'
-    if k=='Main': desc='나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. NCASS AIX, NCASS Steel, APS AI를 개발하고 Autodesk 실버 파트너로 PowerMill·Fusion을 공급합니다.'
+    desc=text(m.group(1)) if m else '나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다.'
+    if k=='Main': desc='나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 금형 분야에서 26년간 쌓은 가공 기술을 방산·로봇 등 정밀 부품 가공으로 넓히고 있습니다.'
     if len(desc)>180: desc=desc[:desc.rfind('.',0,180)+1] or desc[:177]+'…'
     url=(BASE+'/'+addr(out)) if BASE else ''
     # json-ld
@@ -207,8 +209,8 @@ if BASE and not NOINDEX:
     sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{BASE}/{addr(o)}</loc><lastmod>{DATES[o]["date"]}</lastmod></url>\n' for o,_,_ in urls)+'</urlset>\n'
     open(OUT+'/sitemap.xml','w').write(sm)
 b=BASE or ''
-ll='# 나이스솔루션 (NICE SOLUTION)\n\n> 나이스솔루션은 금형과 정밀 부품 가공 기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 2000년에 설립했고, NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.\n\n'
-groups=[('자사 개발 제품',['ncass-aix.html','ncass-steel.html','aps-ai.html']),('공급·지원 제품',['powermill.html','fusion.html','ncbrain.html','siemens-nx.html']),('해결하는 문제',['solution-cam-time.html','solution-similar-parts.html','solution-cam-adoption.html','solution-equipment-bottleneck.html']),('기술',['tech-shape-analysis.html','tech-cam-automation.html','tech-machining-conditions.html','tech-equipment-monitoring.html']),('사례와 소식',['cases.html','news.html']+[PAGES[k][0] for k in NEWS]),('회사와 문의',['about.html','faq.html','support.html','contact.html'])]
+ll='# 나이스솔루션 (NICE SOLUTION)\n\n> 나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 금형 분야에서 26년간 쌓은 가공 기술을 방산·로봇 등 정밀 부품 가공으로 넓히고 있습니다. 2000년에 설립했고, NCASS AIX, NCASS Steel, APS AI를 직접 개발하며, 오토데스크코리아 실버 파트너로서 Autodesk Fusion with PowerMill과 Autodesk Fusion을 공급합니다. 대표 전화 02-2027-0077.\n\n'
+groups=[('자사 개발 제품',['ncass-aix.html','ncass-steel.html','aps-ai.html']),('공급·지원 제품',['powermill.html','fusion.html','ncbrain.html','siemens-nx.html']),('해결하는 문제',['solution-cam-time.html','solution-similar-parts.html','solution-cam-adoption.html','solution-equipment-bottleneck.html']),('적용 산업',['industry-precision-parts.html','industry-mold.html']),('기술',['tech-shape-analysis.html','tech-cam-automation.html','tech-machining-conditions.html','tech-equipment-monitoring.html']),('사례와 소식',['cases.html','news.html']+[PAGES[k][0] for k in NEWS]),('회사와 문의',['about.html','faq.html','support.html','contact.html'])]
 d={o:(t,ds) for o,t,ds in urls}
 for g,os_ in groups:
     ll+=f'## {g}\n\n'+''.join(f'- [{d[o][0].split(" | ")[0]}]({(b+'/') if b else ''}{addr(o)}): {d[o][1]}\n' for o in os_)+'\n'
