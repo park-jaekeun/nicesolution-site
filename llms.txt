@@ -4,7 +4,7 @@
 
 ## 자사 개발 제품
 
-- [엔카스 AIX (NCASS AIX)](ncass-aix.html): NCASS AIX는 나이스솔루션이 개발한 AI 기반 CAM 지능화 솔루션입니다. 3D 모델의 형상을 AI로 분석해 과거에 가공한 비슷한 모델을 찾고, 공정·공구·가공조건을 추천하며, Autodesk PowerMill과 연계해 가공 경로를 만듭니다.
+- [엔카스 AIX (NCASS AIX)](ncass-aix.html): NCASS AIX는 나이스솔루션이 개발한 AI 기반 CAM 지능화 솔루션입니다. 3D 모델의 형상을 AI로 분석해 과거에 가공한 비슷한 모델을 찾고, 공정·공구·가공조건을 추천하며, Autodesk PowerMill과 연계해 가공 경로를 만듭니다. 작업자가 고친 내용을 학습해 숙련자의 판단을 회사의 데이터로 남깁니다.
 - [엔카스 스틸 (NCASS Steel)](ncass-steel.html): NCASS Steel은 나이스솔루션이 개발한 CAM 자동화·가공 데이터 표준화 솔루션입니다. 3D 모델의 형상을 분석해 회사가 쌓아 둔 가공 기준대로 공구·가공 순서·가공조건을 자동으로 설계하고, Autodesk PowerMill과 연계해 가공 경로를 만듭니다.
 - [APS AI (ENFLO Vi·ENFLO C)](aps-ai.html): APS AI는 나이스솔루션의 설비 모니터링 제품 ENFLO Vi와 AI 스케줄러 ENFLO C로 이루어진 생산계획 솔루션입니다. 설비 데이터를 실시간으로 모으고, 가공시간을 예측해 작업을 설비에 배정하며, 현장 상황이 바뀌면 일정을 다시 계획합니다.
 
