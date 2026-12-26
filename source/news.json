@@ -125,18 +125,6 @@
   }
  },
  {
-  "date": "2026-12-07",
-  "cat": "제품",
-  "title": "엔카스 AIX(NCASS AIX) 제품 안내",
-  "summary": "NCASS AIX의 기능, 작업 흐름, 적용 대상을 정리해 안내했습니다. AI 형상분석으로 유사모델 검색, 형상 군집화, 가공시간 예측, 공정·공구·가공조건 추천을 지원합니다.",
-  "links": [
-   [
-    "NCASS AIX 제품 페이지",
-    "NcassAix.dc.html"
-   ]
-  ]
- },
- {
   "slug": "autodesk-silver-partner",
   "date": "2026-11-27",
   "cat": "공지",
