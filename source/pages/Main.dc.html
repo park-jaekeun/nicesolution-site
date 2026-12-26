@@ -14,6 +14,10 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;color:#10233D;back
 a{color:#0058A8}a:hover{color:#003E78}
 h1,h2,h3,p,ul{margin:0}
 ul{padding:0;list-style:none}
+@keyframes heroZoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+.hero-zoom{animation:heroZoom 12s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){.hero-zoom{animation:none}}
+@media (max-width:960px){.hero-pic{left:0 !important}.hero-shade{background:rgba(9,20,38,.8) !important}}
 </style>
 </helmet>
 <div style="width: 100%; background: #FFFFFF">
@@ -35,22 +39,18 @@ ul{padding:0;list-style:none}
 </div>
 </header>
 
-<section id="top" style="background: #F3F7FC">
-<div style="max-width: 1200px; margin: 0 auto; padding: 84px 32px 92px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-<p style="font-size: 14px; font-weight: 700; color: #0058A8; letter-spacing: 0.04em">AI 기반 3D 형상 인지형 가공공정 지능화</p>
-<h1 style="font-size: 54px; line-height: 1.22; font-weight: 900; letter-spacing: -0.03em">제조 AI로,<br>자율제조의 미래를 열다</h1>
-<p style="font-size: 21px; line-height: 1.65; font-weight: 700; color: #10233D">숙련자의 노하우를 회사의 데이터로 남기고, AI가 그 데이터로 공정과 가공조건을 추천합니다.</p>
-<p style="font-size: 16px; line-height: 1.75; color: #2F405A">나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 금형 분야에서 26년간 쌓은 가공 기술을 방산·로봇 등 정밀 부품 가공으로 넓히고 있습니다. 설비 모니터링과 AI 생산 스케줄링도 개발하고, Autodesk 실버 파트너로 PowerMill·Fusion을 공급합니다.</p>
+<section id="top" style="position: relative; overflow: hidden; background: #091426">
+<div class="hero-pic" style="position: absolute; top: 0; right: 0; bottom: 0; left: 38%; overflow: hidden"><img class="hero-zoom" src="/_blob/3e2e9ae2af60488a446a1079eb38d955" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 45% 45%; display: block"></div>
+<div class="hero-shade" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: linear-gradient(90deg, #091426 0%, #091426 38%, rgba(9,20,38,0.72) 52%, rgba(9,20,38,0.12) 70%, rgba(9,20,38,0.05) 100%)"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 84px 32px 92px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 0 1 660px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="font-size: 14px; font-weight: 700; color: #7CC4FF; letter-spacing: 0.04em">AI 기반 3D 형상 인지형 가공공정 지능화</p>
+<h1 style="font-size: 54px; line-height: 1.22; font-weight: 900; letter-spacing: -0.03em; color: #FFFFFF">제조 AI로,<br>자율제조의 미래를 열다</h1>
+<p style="font-size: 21px; line-height: 1.65; font-weight: 700; color: #FFFFFF">숙련자의 노하우를 회사의 데이터로 남기고, AI가 그 데이터로 공정과 가공조건을 추천합니다.</p>
+<p style="font-size: 16px; line-height: 1.75; color: #D5DEEA">나이스솔루션은 CNC 가공을 하는 제조기업을 위한 CAM 자동화·제조 AI 소프트웨어를 개발하고 공급하는 회사입니다. 금형 분야에서 26년간 쌓은 가공 기술을 방산·로봇 등 정밀 부품 가공으로 넓히고 있습니다. 설비 모니터링과 AI 생산 스케줄링도 개발하고, Autodesk 실버 파트너로 PowerMill·Fusion을 공급합니다.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
-<a href="#contact" style="display: inline-block; padding: 15px 28px; border-radius: 8px; background: #0058A8; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 700">도입 상담 문의</a>
-<a href="#products" style="display: inline-block; padding: 14px 27px; border-radius: 8px; border: 1px solid #0058A8; background: #FFFFFF; color: #0058A8; text-decoration: none; font-size: 16px; font-weight: 700">제품 보기</a>
-</div>
-</div>
-<div style="flex: 1 1 460px; min-width: 0">
-<div style="border-radius: 14px; background: #FFFFFF; border: 1px solid #CBD7E8; padding: 12px; box-shadow: 0 24px 60px rgba(16,35,61,0.16)">
-<img src="/_blob/153a6d9c59cc27d58b29e87c2e20f359" alt="NCASS AIX 실제 화면: 가공공정 리스트와 3D 형상분석 결과, PowerMill에서 생성된 가공 경로" style="width: 100%; aspect-ratio: 908 / 687; object-fit: cover; border-radius: 8px; display: block">
-<p style="font-size: 13px; color: #47566F; padding: 10px 4px 2px">NCASS AIX: 3D 형상을 분석해 유사 모델과 가공 공정을 찾는 화면</p>
+<a href="#contact" style="display: inline-block; padding: 15px 28px; border-radius: 8px; background: #0A6FD0; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 700">도입 상담 문의</a>
+<a href="#products" style="display: inline-block; padding: 14px 27px; border-radius: 8px; border: 1px solid #FFFFFF; background: transparent; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 700">제품 보기</a>
 </div>
 </div>
 </div>
