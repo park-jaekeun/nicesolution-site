@@ -26,6 +26,10 @@ html{scroll-behavior:smooth}
 @media (max-width:720px){.qform{height:2600px}}
 @media (max-width:400px){.qform{height:2780px}}
 img{max-width:100%;height:auto}
+@keyframes heroZoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+.hero-zoom{animation:heroZoom 12s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){.hero-zoom{animation:none}}
+@media (max-width:960px){.hero-pic{left:0 !important}.hero-shade{background:rgba(9,20,38,.8) !important}}
 html{scroll-padding-top:76px}
 header{position:sticky;top:0;z-index:50}
 @media (max-width:960px){
@@ -86,6 +90,7 @@ section>div,header>div,footer>div{padding-left:20px !important;padding-right:20p
 <div style="flex: 1 1 440px; min-width: 0">
 <div style="border-radius: 14px; background: #FFFFFF; border: 1px solid #CBD7E8; padding: 12px; box-shadow: 0 24px 60px rgba(16,35,61,0.16)">
 <img fetchpriority="high" src="assets/ncass-aix-screen.png" width="908" height="687" alt="NCASS AIX 실제 화면: 가공공정 리스트와 3D 형상분석 결과, PowerMill에서 생성된 가공 경로" style="width: 100%; aspect-ratio: 908 / 687; object-fit: cover; border-radius: 8px; display: block">
+<p style="font-size: 13px; color: #47566F; padding: 10px 4px 2px">NCASS AIX: 3D 형상을 분석해 유사 모델과 가공 공정을 찾는 화면</p>
 </div>
 </div>
 </div>
