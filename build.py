@@ -174,10 +174,8 @@ for k,(out,title,crumb,kind) in PAGES.items():
     if faqs: graph.append({"@type":"FAQPage","mainEntity":faqs})
     if crumb and BASE:
         items=[{"@type":"ListItem","position":1,"name":"홈","item":BASE+"/"}]
-        for i,c in enumerate(crumb): 
-            it={"@type":"ListItem","position":i+2,"name":c}
-            if i==len(crumb)-1: it["item"]=url
-            items.append(it)
+        # 구글은 마지막을 뺀 모든 단계에 주소(item)를 요구한다. 주소가 없는 묶음 이름(제품 등)은 넣지 않는다.
+        items.append({"@type":"ListItem","position":2,"name":crumb[-1],"item":url})
         graph.append({"@type":"BreadcrumbList","itemListElement":items})
     ld=json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False) if graph else ''
     hel=hel.replace('<link href="https://fonts.googleapis.com','<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link href="https://fonts.googleapis.com').replace('</style>',EXTRA_CSS+'</style>')
