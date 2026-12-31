@@ -6,7 +6,7 @@ BASE=os.environ.get('BASE','').rstrip('/')       # e.g. https://nicesolution.net
 NOINDEX=os.environ.get('NOINDEX','1')=='1'
 CLEAN=os.environ.get('CLEAN','0')=='1'          # Cloudflare Pages용: 주소 끝의 .html을 뗀다
 def addr(o): return '' if o=='index.html' else (o[:-5] if CLEAN and o.endswith('.html') else o)
-FORM_URL=os.environ.get('FORM_URL','https://docs.google.com/forms/d/e/1FAIpQLSeW_5mtNpuhQ6xekUrhQXwDKXWGlU5j_UgQwoh9VDFnwLZ3lA/viewform')
+FORM_URL=os.environ.get('FORM_URL','https://docs.google.com/forms/d/e/1FAIpQLSfiUMYg5xHOeuyxiDvL_MkoJcVuRpT3dvAIMq-JCX2nHJUQfQ/viewform')
 if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT+'/assets')
 PAGES={ # src: (out, seo title, crumb list, kind)
