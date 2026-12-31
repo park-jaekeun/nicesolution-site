@@ -188,6 +188,11 @@ for k,(out,title,crumb,kind) in PAGES.items():
 <meta name="description" content="{html.escape(desc)}">
 {'<meta name="robots" content="noindex, nofollow">' if NOINDEX else '<meta name="robots" content="index, follow">'}
 {f'<link rel="canonical" href="{url}">' if url else ''}
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="나이스솔루션">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="나이스솔루션">
 <meta property="og:title" content="{html.escape(title)}">
