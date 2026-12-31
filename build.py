@@ -36,6 +36,7 @@ PAGES={ # src: (out, seo title, crumb list, kind)
 'News':('news.html','소식 | 공지·보도·전시·수상 | 나이스솔루션',['소식'],'plain'),
 'Support':('support.html','고객지원 | 원격지원·카카오톡·매뉴얼 | 나이스솔루션 02-2027-0077',['고객지원'],'contact'),
 'Privacy':('privacy.html','개인정보 처리방침 | 나이스솔루션',['개인정보 처리방침'],'plain'),
+'Privacy20261225':('privacy-20261225.html','개인정보 처리방침 (2026년 12월 25일) | 나이스솔루션',['개인정보 처리방침','2026년 12월 25일 방침'],'plain'),
 }
 import news
 NEWS={'News-'+n['slug']:n for n in news.make() if n.get('body')}
@@ -113,7 +114,7 @@ for k,(out,title,crumb,kind) in PAGES.items():
     assert '.dc.html' not in body,(k,re.findall(r'href="[^"]*dc.html"',body))
     if k!='Main':
         body=re.sub(r'<a href="index.html"( style="color: #(?:10233D|0058A8); text-decoration: none(?:; font-weight: 700)?")>제품</a>',r'<a href="index.html#products"\1>제품</a>',body)
-        body=body.replace('<a href="#faq" style="color: #10233D; text-decoration: none">FAQ</a>','<a href="faq.html" style="color: #10233D; text-decoration: none">FAQ</a>') if k in('Contact','Privacy') else body
+        body=body.replace('<a href="#faq" style="color: #10233D; text-decoration: none">FAQ</a>','<a href="faq.html" style="color: #10233D; text-decoration: none">FAQ</a>') if k in('Contact','Privacy','Privacy20261225') else body
     body=body.replace('href="https://nicesolution.net" style="color: #C6D1E2">고객지원 · 원격지원','href="https://nicesolution.net" rel="noopener" style="color: #C6D1E2">고객지원 · 원격지원')
     if k=='Main':
         # drop video placeholder section and bracket placeholders
