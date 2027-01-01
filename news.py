@@ -2,7 +2,7 @@
 소식을 더할 때는 news.json 맨 위에 항목을 넣고 python3 build.py를 실행한다. 이 파일이 만든 아래 부분은 직접 고치지 않는다.
 - source/pages/News.dc.html의 목록, source/pages/News-*.dc.html 전체, source/pages/Main.dc.html의 소식 카드
 항목: date, cat, title, summary, links는 필수. slug와 body가 있으면 상세 페이지가 생긴다.
-body: ["h2",제목] ["p",문단] ["ul",[항목]] ["q",인용문,말한 사람] ["img",그림 번호,대체텍스트,설명]   image: id, alt, cap, narrow(1 좁게, 2 중간)"""
+body: ["h2",제목] ["p",문단] ["ul",[항목]] ["q",인용문,말한 사람] ["img",그림 번호,대체텍스트,설명,최대 너비(생략하면 820)]   image: id, alt, cap, narrow(1 좁게, 2 중간)"""
 import glob,html,json,os,re
 R=os.path.dirname(os.path.abspath(__file__))+'/source'
 P=R+'/pages/'
@@ -45,7 +45,7 @@ def block(b):
     if k=='p': return f'<p style="font-size: 17px; line-height: 1.85; color: #2F405A">{e(b[1])}</p>'
     if k=='ul': return '<ul style="display: flex; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.75; color: #2F405A; list-style: disc; padding-left: 22px">'+''.join(f'<li>{e(x)}</li>' for x in b[1])+'</ul>'
     if k=='q': return f'<blockquote style="margin: 8px 0; padding: 20px 24px; border-radius: 10px; background: #F3F7FC"><p style="font-size: 18px; line-height: 1.75; font-weight: 500; color: #10233D">"{e(b[1])}"</p><p style="font-size: 15px; color: #47566F; margin-top: 8px">{e(b[2])}</p></blockquote>'
-    if k=='img': return figure(b[1],b[2],b[3],820)
+    if k=='img': return figure(b[1],b[2],b[3],b[4] if len(b)>4 else 820)
     raise SystemExit('모르는 종류: '+k)
 def detail(n,shell):
     im=n.get('image'); fig=''
